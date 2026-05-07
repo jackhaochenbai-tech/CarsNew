@@ -12,7 +12,7 @@ def print_all_cars():
         results = cursor.fetchall()
 
         for car in results:
-            print(f"Car: {car[1]} Top Speed: {car[2]}")
+            print(f"Car: {car[0]} Top Speed: {car[1]}")
 
 if __name__ == "__main__":
-    print("hello")
+    print_all_cars()
